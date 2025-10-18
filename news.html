@@ -24,7 +24,7 @@
         </div>
     </div>
 
-    <div class="content">
+    <main class="content">
         <div class="block">
             <div class="title">FMG відкриває новий шоурум у Львові</div>
             <div class="image"> <img usemap="#map" src="img/1.png" alt=""> <map name="map">
@@ -47,7 +47,7 @@
             <div class="text">
                 <article>
                     <aside>
-                        <p><ruby>
+                        <p style="white-space: pre;"><ruby>
                                 <rb>FMG</rb>
                             </ruby>презентує серію меблів ECO <sub>(Ecological, Comfortable, Optimal)</sub> ,
                             виготовлених з
@@ -61,14 +61,33 @@
 
 
         </div>
-    </div>
+        <div class="block">
+            <!-- form for creating news -->
+            <form id="news_form" >
+                <label>Назва новини </label>
+                <input type="text" name="news_title">
+                <br>
+                <label style="font-family:sans-serif ;">Текст новини</label>
+                <textarea rows="5" cols="50" name="news_text"></textarea>
+
+                <label style="font-family:'Lucida Sans Unicode' ;">Display image?</label>
+                <select name="image" id="sel_item">
+                    <option value="0">0</option>
+                    <option value="1">1</option>
+
+                </select>
+                <input type="hidden" name="display_image" id="image_input">
+                <br><button type="button" onclick="addNews()" id="submit_button">Опублікувати</button>
+            </form>
+        </div>
+    </main>
 
     <div class="footer">
         Сватенко Степан Олександрович
     </div>
 
-
+    <script src="js/myscript.js"></script>
 </body>
-<script src="js/myscript.js"></script>
+
 
 </html>

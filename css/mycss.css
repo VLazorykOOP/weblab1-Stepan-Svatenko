@@ -85,7 +85,11 @@ body {
   border: #A67648 3px solid;
   padding: 5px;
   text-decoration: none;
-
+  text-decoration: underline;
+  text-shadow: #A67648 1px 1px 1px;
+  word-spacing: 2px;
+  font-variant: small-caps;
+  font-stretch: extra-expanded;
   /* color: #E7CBAC; */
 }
 
@@ -171,6 +175,24 @@ main>.block>.title {
 main>table {
   border-collapse: collapse;
   width: 100%;
+}
+
+main>.block>form>textarea {
+  background-color: #E5BCA2;
+  border: 3px solid #A67648;
+  width: 100%;
+  height: 100px;
+  resize: none;
+  font-family: 'Gill Sans';
+  color: #A67648;
+  font-size: 1.5vh;
+  font-weight: lighter;
+}
+
+main>.block>form>button {
+  font-family: 'Arial Narrow Bold';
+  font-weight: 400;
+
 }
 
 td,
